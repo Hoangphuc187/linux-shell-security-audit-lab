@@ -1,0 +1,13 @@
+=== SECURITY REPORT ===
+Generated at: Sun Mar 22 08:44:29 PM EDT 2026
+---------------------------------
+
+[HIGH] World-writable files found:
+./test.txt
+[MEDIUM] Executable files:
+./secure_audit.sh
+./pro_audit.sh
+./vuln.sh
+./test.txt
+[INFO] Total files: 6
+---------------------------------

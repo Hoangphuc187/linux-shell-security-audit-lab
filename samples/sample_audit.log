@@ -1,0 +1,8 @@
+[ERROR] Invalid input!
+[INFO] Scanning directory: .
+[INFO] Checking world-writable files...
+[ALERT] Dangerous files found!
+./test.txt
+2026-03-22 20:44:29 - Scanning .
+2026-03-22 20:44:29 - World-writable files found
+2026-03-22 20:44:29 - Executable files found

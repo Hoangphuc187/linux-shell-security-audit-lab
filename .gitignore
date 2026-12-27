@@ -1,0 +1,11 @@
+# Runtime outputs generated during local testing
+audit.log
+report.txt
+lab_sandbox/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
